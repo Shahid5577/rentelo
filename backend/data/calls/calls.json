@@ -1,0 +1,1441 @@
+[
+  {
+    "call_id": "CALL-293C6B29",
+    "booking_id": "RNT-2024-00001",
+    "customer_id": "CUST-0001",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Arjun Sharma",
+    "status": "initiated",
+    "messages": [],
+    "started_at": "2026-03-30T06:55:20.383Z"
+  },
+  {
+    "call_id": "CALL-C66C8EA2",
+    "booking_id": "RNT-2024-00001",
+    "customer_id": "CUST-0001",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Arjun Sharma",
+    "status": "initiated",
+    "messages": [],
+    "started_at": "2026-03-30T06:55:24.555Z"
+  },
+  {
+    "call_id": "CALL-ED6C29BB",
+    "booking_id": "RNT-2024-00001",
+    "customer_id": "CUST-0001",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Arjun Sharma",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Arjun, this is Rentelo calling. Your Honda City is scheduled for pickup at Koramangala Hub on 15/3/2024 at 10:00 am. Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:02:17.884Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:02:17.883Z"
+  },
+  {
+    "call_id": "CALL-BB6E78DD",
+    "booking_id": "RNT-2024-00003",
+    "customer_id": "CUST-0003",
+    "agent_id": "AGENT-002",
+    "category_id": "CAT-003",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Rahul Nair",
+    "status": "initiated",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Rahul, this is an urgent call from Rentelo. Your Toyota Innova booking was due for return on 21/3/2024. There is an outstanding amount of INR 6000 including penalties. Press 1 to arrange immediate return, Press 2 to make payment, Press 3 to speak with our recovery team, or stay on the line for immediate assistance.",
+        "timestamp": "2026-03-30T11:09:35.850Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:09:35.726Z"
+  },
+  {
+    "call_id": "CALL-24A0ADDB",
+    "booking_id": "RNT-2024-00003",
+    "customer_id": "CUST-0003",
+    "agent_id": "AGENT-002",
+    "category_id": "CAT-003",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Rahul Nair",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Rahul, this is an urgent call from Rentelo. Your Toyota Innova booking was due for return on 21/3/2024. There is an outstanding amount of INR 6000 including penalties. Press 1 to arrange immediate return, Press 2 to make payment, Press 3 to speak with our recovery team, or stay on the line for immediate assistance.",
+        "timestamp": "2026-03-30T11:10:33.961Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:10:33.960Z"
+  },
+  {
+    "call_id": "CALL-5DE9E64B",
+    "booking_id": "RNT-2024-00003",
+    "customer_id": "CUST-0003",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-003",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Rahul Nair",
+    "status": "initiated",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Rahul, this is an urgent call from Rentelo. Your Toyota Innova booking was due for return on 21/3/2024. There is an outstanding amount of INR 6000 including penalties. Press 1 to arrange immediate return, Press 2 to make payment, Press 3 to speak with our recovery team, or stay on the line for immediate assistance.",
+        "timestamp": "2026-03-30T11:10:44.554Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:10:44.429Z"
+  },
+  {
+    "call_id": "CALL-5A0B59FD",
+    "booking_id": "RNT-2024-00003",
+    "customer_id": "CUST-0003",
+    "agent_id": "AGENT-003",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Rahul Nair",
+    "status": "initiated",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Rahul, this is Rentelo calling. Your Toyota Innova is scheduled for pickup at Whitefield Hub on 17/3/2024 at 02:00 pm. Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:11:52.762Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:11:52.633Z"
+  },
+  {
+    "call_id": "CALL-98D83960",
+    "booking_id": "RNT-2024-00003",
+    "customer_id": "CUST-0003",
+    "agent_id": "AGENT-003",
+    "category_id": "CAT-001",
+    "call_type": "inbound",
+    "phone_number": "7095931891",
+    "customer_name": "Rahul Nair",
+    "status": "initiated",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Rahul, this is Rentelo calling. Your Toyota Innova is scheduled for pickup at Whitefield Hub on 17/3/2024 at 02:00 pm. Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:12:15.524Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:12:15.395Z"
+  },
+  {
+    "call_id": "CALL-505D6056",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:27:11.554Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:27:11.554Z"
+  },
+  {
+    "call_id": "CALL-CB7C0D1C",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:27:19.449Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:27:19.448Z"
+  },
+  {
+    "call_id": "CALL-2A7985E8",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Customer, this is Priya from Rentelo vehicle rental. How can I assist you today?",
+        "timestamp": "2026-03-30T11:29:10.289Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:29:10.288Z"
+  },
+  {
+    "call_id": "CALL-C9AFE048",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello and thank you for calling Rentelo, my name is Priya and I'll be happy to help you with any questions or concerns you may have today. How can I assist you?",
+        "timestamp": "2026-03-30T11:29:16.768Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:29:16.767Z"
+  },
+  {
+    "call_id": "CALL-ABCD604D",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello, this is Priya from Rentelo, how are you today? I'm here to help with any questions or concerns you may have about your rental experience. Is there something specific I can assist you with or would you like to discuss your upcoming rental plans?",
+        "timestamp": "2026-03-30T11:29:17.905Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:29:17.904Z"
+  },
+  {
+    "call_id": "CALL-B93851DA",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:34:23.246Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:34:23.245Z"
+  },
+  {
+    "call_id": "CALL-339F4CE7",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:34:52.928Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:34:52.927Z"
+  },
+  {
+    "call_id": "CALL-BE7D649F",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:37:56.539Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:37:56.538Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T11:37:56.539Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T11:37:56.732Z",
+        "reference": "18672177487067632"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487067632",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487067632</message></response>"
+  },
+  {
+    "call_id": "CALL-21F07822",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi there Customer, this is Priya from Rentelo vehicle rental. How can I assist you today?",
+        "timestamp": "2026-03-30T11:39:47.351Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:39:47.351Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T11:39:47.352Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T11:39:47.499Z",
+        "reference": "18672177487078791"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487078791",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487078791</message></response>"
+  },
+  {
+    "call_id": "CALL-5FED9849",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Customer, thank you for reaching out to Rentelo. My name is Priya and I'll be happy to assist you today. Is there something specific I can help you with or would you like me to explain a bit more about how I can assist you?",
+        "timestamp": "2026-03-30T11:46:02.394Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:46:02.393Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T11:46:02.395Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T11:46:02.564Z",
+        "reference": "18672177487116233"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487116233",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487116233</message></response>"
+  },
+  {
+    "call_id": "CALL-0D10FB08",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:48:10.052Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:48:10.051Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T11:48:10.053Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T11:48:10.275Z",
+        "reference": "18672177487129061"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487129061",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487129061</message></response>"
+  },
+  {
+    "call_id": "CALL-A33390AD",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello, thank you for calling Rentelo. My name is Priya and I'll be happy to help you with any questions or concerns you may have about your rental experience. Can you please tell me a little bit about why you're calling today?",
+        "timestamp": "2026-03-30T11:51:34.296Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:51:34.295Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T11:51:34.296Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T11:51:34.500Z",
+        "reference": "18672177487149421"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487149421",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487149421</message></response>"
+  },
+  {
+    "call_id": "CALL-FAD43A9F",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T11:59:01.144Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:59:01.144Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T11:59:01.145Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T11:59:01.384Z",
+        "reference": "18672177487194191"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487194191",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487194191</message></response>"
+  },
+  {
+    "call_id": "CALL-BFCBF031",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi there, this is Priya with Rentelo. How can I help you today?",
+        "timestamp": "2026-03-30T11:59:39.269Z"
+      }
+    ],
+    "started_at": "2026-03-30T11:59:39.268Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T11:59:39.270Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T11:59:39.431Z",
+        "reference": "18672177487197961"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487197961",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487197961</message></response>"
+  },
+  {
+    "call_id": "CALL-3A11401A",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi there, thank you for calling Rentelo. My name is Priya, I'll be happy to assist you with any questions or concerns you may have. Can you please tell me a little bit about why you're reaching out to us today?",
+        "timestamp": "2026-03-30T12:07:17.619Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:07:17.618Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:07:17.620Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:07:17.832Z",
+        "reference": "18672177487243762"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487243762",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487243762</message></response>"
+  },
+  {
+    "call_id": "CALL-38BCD12A",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:17:38.801Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:17:38.800Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:17:38.802Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:17:39.006Z",
+        "reference": "18672177487305831"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487305831",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487305831</message></response>"
+  },
+  {
+    "call_id": "CALL-C021C9EF",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:18:56.356Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:18:56.355Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:18:56.357Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:18:56.563Z",
+        "reference": "18672177487313691"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487313691",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487313691</message></response>"
+  },
+  {
+    "call_id": "CALL-E082F87D",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:20:07.611Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:20:07.610Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:20:07.612Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:20:07.865Z",
+        "reference": "18672177487320764"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487320764",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487320764</message></response>"
+  },
+  {
+    "call_id": "CALL-AA5557CA",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:21:05.167Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:21:05.166Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:21:05.168Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:21:05.369Z",
+        "reference": "18672177487326521"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487326521",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487326521</message></response>"
+  },
+  {
+    "call_id": "CALL-43369157",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:22:18.644Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:22:18.643Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:22:18.646Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:22:18.875Z",
+        "reference": "18672177487333873"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487333873",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487333873</message></response>"
+  },
+  {
+    "call_id": "CALL-0FD657E4",
+    "booking_id": "RNT-2024-00001",
+    "customer_id": "CUST-0001",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "+917095931891",
+    "customer_name": "Arjun Sharma",
+    "status": "completed",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Arjun, this is Rentelo calling. Your Honda City is scheduled for pickup at Koramangala Hub on 15/3/2024 at 10:00 am. Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:30:15.813Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:30:15.811Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:30:15.814Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:30:16.178Z",
+        "reference": "18672177487381671"
+      },
+      {
+        "event": "status_callback",
+        "note": "Status callback: answered (1s)",
+        "at": "2026-03-30T12:30:30.137Z"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487381671",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487381671</message></response>",
+    "ended_at": "2026-03-30T12:30:30.138Z",
+    "duration_seconds": 14,
+    "ai_summary": "There is no customer response to summarize.",
+    "disposition": "resolved",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-A05F4F30",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:32:54.938Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:32:54.937Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:32:54.939Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:32:55.634Z",
+        "reference": "18672177487397562"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487397562",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487397562</message></response>"
+  },
+  {
+    "call_id": "CALL-542269FD",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "completed",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:34:54.122Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:34:54.121Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:34:54.124Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:34:54.367Z",
+        "reference": "18672177487409411"
+      },
+      {
+        "event": "answered",
+        "note": "Customer answered call. Voice webhook hit.",
+        "at": "2026-03-30T12:35:05.586Z"
+      },
+      {
+        "event": "status_callback",
+        "note": "Status callback: answered (3s)",
+        "at": "2026-03-30T12:35:12.701Z"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487409411",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487409411</message></response>",
+    "ended_at": "2026-03-30T12:35:12.703Z",
+    "duration_seconds": 18,
+    "ai_summary": "There is no information about a customer needing assistance. This appears to be a pre-automated call to confirm a vehicle rental pickup.",
+    "disposition": "resolved",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-279288B2",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "completed",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:36:19.099Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:36:19.098Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:36:19.099Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:36:19.319Z",
+        "reference": "18672177487417951"
+      },
+      {
+        "event": "answered",
+        "note": "Customer answered call. Voice webhook hit.",
+        "at": "2026-03-30T12:36:28.689Z"
+      },
+      {
+        "event": "status_callback",
+        "note": "Status callback: answered (2s)",
+        "at": "2026-03-30T12:36:35.733Z"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487417951",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487417951</message></response>",
+    "ended_at": "2026-03-30T12:36:35.734Z",
+    "duration_seconds": 16,
+    "ai_summary": "There is no information provided about the customer's issue or the resolution. The call appears to be a standard automated message for a vehicle rental pickup confirmation.",
+    "disposition": "resolved",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-9D5E8551",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "completed",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:37:58.828Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:37:58.827Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:37:58.829Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:37:59.034Z",
+        "reference": "18672177487427961"
+      },
+      {
+        "event": "answered",
+        "note": "Customer answered call. Voice webhook hit.",
+        "at": "2026-03-30T12:38:07.640Z"
+      },
+      {
+        "event": "status_callback",
+        "note": "Status callback: answered (2s)",
+        "at": "2026-03-30T12:38:14.820Z"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487427961",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487427961</message></response>",
+    "ended_at": "2026-03-30T12:38:14.821Z",
+    "duration_seconds": 15,
+    "ai_summary": "There is no customer response provided.",
+    "disposition": "resolved",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-37010B45",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "completed",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-03-30T12:39:40.349Z"
+      }
+    ],
+    "started_at": "2026-03-30T12:39:40.348Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T12:39:40.352Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T12:39:40.580Z",
+        "reference": "18672177487438011"
+      },
+      {
+        "event": "answered",
+        "note": "Customer answered call. Voice webhook hit.",
+        "at": "2026-03-30T12:39:48.994Z"
+      },
+      {
+        "event": "status_callback",
+        "note": "Status callback: answered (2s)",
+        "at": "2026-03-30T12:39:56.098Z"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487438011",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487438011</message></response>",
+    "ended_at": "2026-03-30T12:39:56.099Z",
+    "duration_seconds": 15,
+    "ai_summary": "There is no customer in this text. It appears to be a pre-recorded automated message from Rentelo.",
+    "disposition": "resolved",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-54ABB434",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "+918618681342",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi there, thank you for calling Rentelo. My name is Priya and I'll be happy to assist you with any questions or concerns you have about your rental experience. How can I help you today?",
+        "timestamp": "2026-03-30T13:39:57.138Z"
+      }
+    ],
+    "started_at": "2026-03-30T13:39:57.136Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-03-30T13:39:57.138Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-03-30T13:39:57.321Z",
+        "reference": "18672177487799761"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177487799761",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177487799761</message></response>"
+  },
+  {
+    "call_id": "CALL-79C9E87B",
+    "booking_id": "RNT-2024-00002",
+    "customer_id": "CUST-0002",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-002",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Priya Reddy",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Priya, this is Rentelo calling. Your Maruti Swift booking is due for return tomorrow at 14/3/2024 09:00 am. Your outstanding amount is INR 3200. Press 1 to extend your booking, Press 2 to confirm drop, Press 3 for payment options, or Press 0 to speak with an agent.",
+        "timestamp": "2026-04-08T11:47:36.564Z"
+      }
+    ],
+    "started_at": "2026-04-08T11:47:36.546Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-04-08T11:47:36.564Z",
+        "channel": "ozonetel"
+      }
+    ]
+  },
+  {
+    "call_id": "CALL-91C0CB19",
+    "booking_id": "RNT-2024-00002",
+    "customer_id": "CUST-0002",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-002",
+    "call_type": "outbound",
+    "phone_number": "8008867816",
+    "customer_name": "Priya Reddy",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Priya, this is Rentelo calling. Your Maruti Swift booking is due for return tomorrow at 14/3/2024 09:00 am. Your outstanding amount is INR 3200. Press 1 to extend your booking, Press 2 to confirm drop, Press 3 for payment options, or Press 0 to speak with an agent.",
+        "timestamp": "2026-04-08T11:48:36.131Z"
+      }
+    ],
+    "started_at": "2026-04-08T11:48:36.129Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-04-08T11:48:36.131Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-04-08T11:48:36.309Z",
+        "reference": "18672177564892271"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672177564892271",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672177564892271</message></response>"
+  },
+  {
+    "call_id": "CALL-51A40EF9",
+    "booking_id": "RNT-2024-00002",
+    "customer_id": "CUST-0002",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-002",
+    "call_type": "outbound",
+    "phone_number": "8008867816",
+    "customer_name": "Priya Reddy",
+    "status": "initiated",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Priya, this is Rentelo calling. Your Maruti Swift booking is due for return tomorrow at 14/3/2024 09:00 am. Your outstanding amount is INR 3200. Press 1 to extend your booking, Press 2 to confirm drop, Press 3 for payment options, or Press 0 to speak with an agent.",
+        "timestamp": "2026-04-08T11:48:42.783Z"
+      }
+    ],
+    "started_at": "2026-04-08T11:48:42.666Z"
+  },
+  {
+    "call_id": "CALL-8BC220C9",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello, thank you for calling Rentelo vehicle rental. My name is Priya, I'll be happy to help you with any questions or concerns you have about your rental experience. How can I assist you today?",
+        "timestamp": "2026-06-14T11:23:04.587Z"
+      }
+    ],
+    "started_at": "2026-06-14T11:23:04.554Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-06-14T11:23:04.599Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-06-14T11:23:05.215Z",
+        "reference": "18672178143619881"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672178143619881",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672178143619881</message></response>"
+  },
+  {
+    "call_id": "CALL-56D58738",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-001",
+    "call_type": "outbound",
+    "phone_number": "8008867816",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo calling. Your  is scheduled for pickup at  on  at . Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+        "timestamp": "2026-06-14T11:23:42.308Z"
+      }
+    ],
+    "started_at": "2026-06-14T11:23:42.306Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-06-14T11:23:42.310Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-06-14T11:23:42.590Z",
+        "reference": "18672178143623651"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672178143623651",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672178143623651</message></response>"
+  },
+  {
+    "call_id": "CALL-C86FFB84",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "8008867816",
+    "customer_name": "Unknown",
+    "status": "queued",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Customer, thank you for reaching out to Rentelo! My name is Priya, and I'll be happy to assist you with any questions or concerns you may have about your rental experience. How can I help you today?",
+        "timestamp": "2026-06-14T11:28:05.351Z"
+      }
+    ],
+    "started_at": "2026-06-14T11:28:05.349Z",
+    "call_events": [
+      {
+        "event": "created",
+        "note": "Call request created from Call Console",
+        "at": "2026-06-14T11:28:05.353Z",
+        "channel": "ozonetel"
+      },
+      {
+        "event": "ozonetel_request",
+        "note": "Ozonetel response: queued",
+        "at": "2026-06-14T11:28:05.691Z",
+        "reference": "18672178143649991"
+      }
+    ],
+    "ozonetel_status": "queued",
+    "ozonetel_reference": "18672178143649991",
+    "ozonetel_response_raw": "<response><status>queued</status><message>18672178143649991</message></response>"
+  },
+  {
+    "call_id": "CALL-8BA428F8",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "N/A",
+    "customer_name": "Unknown Customer",
+    "status": "completed",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello, thank you for calling Rentelo vehicle rental. My name is Priya and I'll be happy to help you with any questions or concerns you may have. How can I assist you today?",
+        "timestamp": "2026-06-14T11:31:14.411Z"
+      }
+    ],
+    "started_at": "2026-06-14T11:31:14.237Z",
+    "ended_at": "2026-06-14T11:31:23.596Z",
+    "duration_seconds": 9,
+    "ai_summary": "There is no text provided about the vehicle rental support call. Please provide the rest of the conversation for me to summarize it in 2-3 sentences.",
+    "disposition": "completed",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-7BA1169F",
+    "booking_id": "RNT-2024-00001",
+    "customer_id": "CUST-0001",
+    "agent_id": "AGENT-001",
+    "category_id": "CAT-003",
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Arjun Sharma",
+    "status": "completed",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello Arjun, this is an urgent call from Rentelo. Your Honda City booking was due for return on 20/3/2024. There is an outstanding amount of INR 3000 including penalties. Press 1 to arrange immediate return, Press 2 to make payment, Press 3 to speak with our recovery team, or stay on the line for immediate assistance.",
+        "timestamp": "2026-06-14T11:31:45.909Z"
+      }
+    ],
+    "started_at": "2026-06-14T11:31:45.472Z",
+    "ended_at": "2026-06-14T11:32:22.170Z",
+    "duration_seconds": 36,
+    "ai_summary": "The customer, Arjun, had an outstanding amount of INR 3000 for a Honda City rental booking that was due for return on 20/3/2024. The issue was resolved by providing Arjun with options to arrange immediate return, make payment, or speak with the recovery team. Next steps would depend on Arjun's chosen action.",
+    "disposition": "completed",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-2334E938",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-003",
+    "category_id": "CAT-005",
+    "call_type": "outbound",
+    "phone_number": "N/A",
+    "customer_name": "Unknown Customer",
+    "status": "completed",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello , this is Rentelo. Thank you for returning your . We hope you had a great experience! On a scale of 1 to 5, how would you rate our service? Press 1 for Poor, Press 2 for Fair, Press 3 for Good, Press 4 for Very Good, or Press 5 for Excellent. Your feedback helps us improve!",
+        "timestamp": "2026-06-14T11:33:22.463Z"
+      }
+    ],
+    "started_at": "2026-06-14T11:33:22.461Z",
+    "ended_at": "2026-06-14T11:34:09.177Z",
+    "duration_seconds": 46,
+    "ai_summary": "There is no summary to provide as the conversation has just started. The agent is asking for a rating and feedback.",
+    "disposition": "completed",
+    "sentiment_score": 0.5
+  },
+  {
+    "call_id": "CALL-117E7139",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi there, this is Priya from Rentelo, how can I assist you today?",
+        "timestamp": "2026-06-19T18:33:04.782Z"
+      }
+    ],
+    "started_at": "2026-06-19T18:33:04.779Z"
+  },
+  {
+    "call_id": "CALL-F03D961D",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hello, thank you for calling Rentelo vehicle rentals. My name is Priya, how can I assist you today?",
+        "timestamp": "2026-06-19T18:39:10.041Z"
+      }
+    ],
+    "started_at": "2026-06-19T18:39:10.039Z"
+  },
+  {
+    "call_id": "CALL-7AF18FB0",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "7095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi there, this is Priya from Rentelo. Welcome to our support team. I'm here to help you with any questions or concerns you may have about your rental experience. How can I assist you today?",
+        "timestamp": "2026-06-19T18:40:09.124Z"
+      }
+    ],
+    "started_at": "2026-06-19T18:40:09.121Z"
+  },
+  {
+    "call_id": "CALL-FF9625DA",
+    "booking_id": null,
+    "customer_id": null,
+    "agent_id": "AGENT-001",
+    "category_id": null,
+    "call_type": "outbound",
+    "phone_number": "917095931891",
+    "customer_name": "Unknown",
+    "status": "initiated",
+    "call_channel": "ozonetel",
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Hi, this is Priya with Rentelo. Thank you for reaching out to us today. How can I assist you with your vehicle rental or account today?",
+        "timestamp": "2026-06-19T18:40:51.122Z"
+      }
+    ],
+    "started_at": "2026-06-19T18:40:51.120Z"
+  }
+]

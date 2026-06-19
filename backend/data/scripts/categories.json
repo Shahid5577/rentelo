@@ -1,0 +1,108 @@
+[
+  {
+    "category_id": "CAT-001",
+    "name": "Pickup Reminder",
+    "type": "outbound",
+    "trigger": "before_pickup",
+    "offset_hours": 24,
+    "priority": 1,
+    "description": "Remind customer about upcoming vehicle pickup",
+    "script": "Hello {{customer_name}}, this is Rentelo calling. Your {{vehicle_model}} is scheduled for pickup at {{pickup_hub}} on {{pickup_date}} at {{pickup_time}}. Please ensure you carry your original driving license and Aadhaar card. Press 1 to confirm your pickup, Press 2 to reschedule, or Press 0 to speak with an agent.",
+    "ivr_options": {
+      "1": { "label": "Confirm Pickup", "action": "confirm_pickup" },
+      "2": { "label": "Reschedule", "action": "reschedule_pickup" },
+      "0": { "label": "Agent", "action": "transfer_human" }
+    },
+    "active": true,
+    "created_at": "2024-01-01T00:00:00+05:30"
+  },
+  {
+    "category_id": "CAT-002",
+    "name": "Drop Reminder",
+    "type": "outbound",
+    "trigger": "before_drop",
+    "offset_hours": 24,
+    "priority": 1,
+    "description": "Remind customer about vehicle return",
+    "script": "Hello {{customer_name}}, this is Rentelo calling. Your {{vehicle_model}} booking is due for return tomorrow at {{due_date}} {{due_time}}. Your outstanding amount is INR {{total_due}}. Press 1 to extend your booking, Press 2 to confirm drop, Press 3 for payment options, or Press 0 to speak with an agent.",
+    "ivr_options": {
+      "1": { "label": "Extend Booking", "action": "extend_booking" },
+      "2": { "label": "Confirm Drop", "action": "confirm_drop" },
+      "3": { "label": "Payment Options", "action": "payment_options" },
+      "0": { "label": "Agent", "action": "transfer_human" }
+    },
+    "active": true,
+    "created_at": "2024-01-01T00:00:00+05:30"
+  },
+  {
+    "category_id": "CAT-003",
+    "name": "Overdue Recovery",
+    "type": "outbound",
+    "trigger": "after_drop",
+    "offset_hours": 2,
+    "priority": 5,
+    "description": "Contact overdue customers for vehicle recovery",
+    "script": "Hello {{customer_name}}, this is an urgent call from Rentelo. Your {{vehicle_model}} booking was due for return on {{due_date}}. There is an outstanding amount of INR {{total_due}} including penalties. Press 1 to arrange immediate return, Press 2 to make payment, Press 3 to speak with our recovery team, or stay on the line for immediate assistance.",
+    "ivr_options": {
+      "1": { "label": "Arrange Return", "action": "confirm_drop" },
+      "2": { "label": "Make Payment", "action": "payment_options" },
+      "3": { "label": "Recovery Team", "action": "transfer_human" }
+    },
+    "active": true,
+    "created_at": "2024-01-01T00:00:00+05:30"
+  },
+  {
+    "category_id": "CAT-004",
+    "name": "Payment Follow-up",
+    "type": "outbound",
+    "trigger": "before_drop",
+    "offset_hours": 48,
+    "priority": 3,
+    "description": "Follow up on pending payments",
+    "script": "Hello {{customer_name}}, this is Rentelo. We noticed you have a pending payment of INR {{payment_due}} for your {{vehicle_model}} booking. Press 1 to receive a payment link on your registered number, Press 2 to speak with our payment team, or Press 0 for other assistance.",
+    "ivr_options": {
+      "1": { "label": "Send Payment Link", "action": "send_payment_link" },
+      "2": { "label": "Payment Team", "action": "transfer_human" },
+      "0": { "label": "Other", "action": "transfer_human" }
+    },
+    "active": true,
+    "created_at": "2024-01-01T00:00:00+05:30"
+  },
+  {
+    "category_id": "CAT-005",
+    "name": "Feedback Call",
+    "type": "outbound",
+    "trigger": "after_drop",
+    "offset_hours": 2,
+    "priority": 4,
+    "description": "Collect customer feedback after vehicle return",
+    "script": "Hello {{customer_name}}, this is Rentelo. Thank you for returning your {{vehicle_model}}. We hope you had a great experience! On a scale of 1 to 5, how would you rate our service? Press 1 for Poor, Press 2 for Fair, Press 3 for Good, Press 4 for Very Good, or Press 5 for Excellent. Your feedback helps us improve!",
+    "ivr_options": {
+      "1": { "label": "Poor", "action": "log_feedback_1" },
+      "2": { "label": "Fair", "action": "log_feedback_2" },
+      "3": { "label": "Good", "action": "log_feedback_3" },
+      "4": { "label": "Very Good", "action": "log_feedback_4" },
+      "5": { "label": "Excellent", "action": "log_feedback_5" }
+    },
+    "active": true,
+    "created_at": "2024-01-01T00:00:00+05:30"
+  },
+  {
+    "category_id": "CAT-006",
+    "name": "Inbound Support",
+    "type": "inbound",
+    "trigger": null,
+    "offset_hours": 0,
+    "priority": 2,
+    "description": "Handle all inbound customer queries",
+    "script": "Welcome to Rentelo customer support! I'm your AI assistant. How can I help you today? You can ask me about your booking status, extend your rental, report an issue, or request assistance. Please tell me how I can help you.",
+    "ivr_options": {
+      "1": { "label": "Booking Status", "action": "check_booking" },
+      "2": { "label": "Extend Rental", "action": "extend_booking" },
+      "3": { "label": "Report Issue", "action": "raise_complaint" },
+      "0": { "label": "Agent", "action": "transfer_human" }
+    },
+    "active": true,
+    "created_at": "2024-01-01T00:00:00+05:30"
+  }
+]

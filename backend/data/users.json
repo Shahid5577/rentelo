@@ -1,0 +1,37 @@
+[
+  {
+    "user_id": "USER-001",
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin",
+    "name": "Admin User",
+    "email": "admin@rentelo.in",
+    "active": true,
+    "permissions": ["all"],
+    "created_at": "2024-01-01T00:00:00+05:30"
+  },
+  {
+    "user_id": "USER-002",
+    "username": "monitor1",
+    "password": "monitor123",
+    "role": "monitoring",
+    "name": "Rajesh Kumar",
+    "email": "rajesh@rentelo.in",
+    "active": true,
+    "permissions": ["view_calls", "view_bookings", "add_notes", "view_customers"],
+    "agent_access": ["AGENT-001", "AGENT-002"],
+    "created_at": "2024-01-01T00:00:00+05:30"
+  },
+  {
+    "user_id": "USER-003",
+    "username": "monitor2",
+    "password": "monitor123",
+    "role": "monitoring",
+    "name": "Deepa Krishnan",
+    "email": "deepa@rentelo.in",
+    "active": true,
+    "permissions": ["view_calls", "view_bookings", "add_notes", "view_customers"],
+    "agent_access": ["AGENT-003"],
+    "created_at": "2024-01-01T00:00:00+05:30"
+  }
+]
