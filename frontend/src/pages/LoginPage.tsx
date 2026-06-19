@@ -26,7 +26,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-dark-950 flex items-center justify-center p-4 relative overflow-hidden">
+    <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-900/20 rounded-full blur-3xl" />
@@ -37,10 +37,10 @@ export default function LoginPage() {
         {/* Logo */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-16 h-16 bg-brand-600/20 border border-brand-600/30 rounded-2xl mb-4">
-            <PhoneCall className="w-8 h-8 text-brand-400" />
+            <PhoneCall className="w-8 h-8 text-brand-700" />
           </div>
-          <h1 className="text-3xl font-bold text-white">Rentelo AI</h1>
-          <p className="text-dark-400 mt-1 text-sm">Agent Operations Platform</p>
+          <h1 className="text-3xl font-bold text-slate-900">Rentelo AI</h1>
+          <p className="text-slate-600 mt-1 text-sm">Agent Operations Platform</p>
         </div>
 
         {/* Features strip */}
@@ -50,16 +50,16 @@ export default function LoginPage() {
             { icon: Shield, label: 'Secure & Monitored' },
             { icon: PhoneCall, label: 'Inbound & Outbound' },
           ].map(({ icon: Icon, label }) => (
-            <div key={label} className="flex-1 bg-dark-900/60 border border-dark-800 rounded-lg p-2 text-center">
-              <Icon className="w-4 h-4 text-brand-400 mx-auto mb-1" />
-              <p className="text-dark-400 text-xs">{label}</p>
+            <div key={label} className="flex-1 bg-white border border-slate-200 rounded-lg p-2 text-center">
+              <Icon className="w-4 h-4 text-brand-700 mx-auto mb-1" />
+              <p className="text-slate-600 text-xs">{label}</p>
             </div>
           ))}
         </div>
 
         {/* Login form */}
         <div className="card p-6">
-          <h2 className="text-lg font-semibold text-white mb-5">Sign In</h2>
+          <h2 className="text-lg font-semibold text-slate-900 mb-5">Sign In</h2>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
               <label className="label">Username</label>
@@ -84,7 +84,7 @@ export default function LoginPage() {
               />
             </div>
             {error && (
-              <div className="bg-red-900/20 border border-red-800/50 text-red-300 text-sm px-3 py-2 rounded-lg">
+              <div className="bg-red-900/20 border border-red-800/50 text-red-700 text-sm px-3 py-2 rounded-lg">
                 {error}
               </div>
             )}
@@ -93,16 +93,16 @@ export default function LoginPage() {
             </button>
           </form>
 
-          <div className="mt-4 pt-4 border-t border-dark-800">
-            <p className="text-dark-500 text-xs mb-2">Demo credentials:</p>
+          <div className="mt-4 pt-4 border-t border-slate-200">
+            <p className="text-slate-600 text-xs mb-2">Demo credentials:</p>
             <div className="grid grid-cols-2 gap-2">
               {[
                 { role: 'Admin', creds: 'admin / admin123' },
                 { role: 'Monitor', creds: 'monitor1 / monitor123' },
               ].map(({ role, creds }) => (
-                <div key={role} className="bg-dark-800/50 rounded-lg p-2">
-                  <p className="text-dark-300 text-xs font-medium">{role}</p>
-                  <p className="text-dark-500 text-xs font-mono">{creds}</p>
+                <div key={role} className="bg-slate-50 rounded-lg p-2">
+                  <p className="text-slate-700 text-xs font-medium">{role}</p>
+                  <p className="text-slate-600 text-xs font-mono">{creds}</p>
                 </div>
               ))}
             </div>

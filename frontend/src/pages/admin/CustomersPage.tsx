@@ -10,8 +10,8 @@ function NotesModal({ customer, onClose, onSave }: {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-lg">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between">
-          <h3 className="font-semibold text-white">Notes — {customer.name}</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between">
+          <h3 className="font-semibold text-slate-900">Notes — {customer.name}</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-4">
@@ -38,8 +38,8 @@ function AddCustomerModal({ onClose, onSave }: { onClose: () => void; onSave: (d
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-lg max-h-[90vh] overflow-y-auto">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between sticky top-0 bg-dark-900">
-          <h3 className="font-semibold text-white">Add Customer</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between sticky top-0 bg-white">
+          <h3 className="font-semibold text-slate-900">Add Customer</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-3">
@@ -73,12 +73,12 @@ function AddCustomerModal({ onClose, onSave }: { onClose: () => void; onSave: (d
             <label className="flex items-center gap-2 cursor-pointer">
               <input type="checkbox" checked={form.dl_verified} onChange={e => setForm(p => ({ ...p, dl_verified: e.target.checked }))}
                 className="w-4 h-4 rounded" />
-              <span className="text-sm text-dark-300">DL Verified</span>
+              <span className="text-sm text-slate-700">DL Verified</span>
             </label>
             <label className="flex items-center gap-2 cursor-pointer">
               <input type="checkbox" checked={form.aadhaar_verified} onChange={e => setForm(p => ({ ...p, aadhaar_verified: e.target.checked }))}
                 className="w-4 h-4 rounded" />
-              <span className="text-sm text-dark-300">Aadhaar Verified</span>
+              <span className="text-sm text-slate-700">Aadhaar Verified</span>
             </label>
           </div>
           <div className="flex gap-2 pt-2">
@@ -147,8 +147,8 @@ export default function CustomersPage() {
     <div className="p-6 space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold text-white">Customers</h1>
-          <p className="text-dark-400 text-sm">{filtered.length} customers</p>
+          <h1 className="text-2xl font-bold text-slate-900">Customers</h1>
+          <p className="text-slate-600 text-sm">{filtered.length} customers</p>
         </div>
         <div className="flex gap-2">
           <input ref={fileRef} type="file" accept=".json" className="hidden" onChange={handleImport} />
@@ -165,7 +165,7 @@ export default function CustomersPage() {
       </div>
 
       <div className="relative">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-dark-500" />
+        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-600" />
         <input value={search} onChange={e => setSearch(e.target.value)}
           className="input pl-9 max-w-sm" placeholder="Search name, phone, ID..." />
       </div>
@@ -173,7 +173,7 @@ export default function CustomersPage() {
       <div className="card overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
-            <thead className="border-b border-dark-800">
+            <thead className="border-b border-slate-200">
               <tr>
                 {['ID', 'Name', 'Phone', 'KYC', 'Tier', 'Payment Rate', 'Bookings', 'Notes', 'Actions'].map(h => (
                   <th key={h} className="text-left table-header px-4 py-3">{h}</th>
@@ -182,15 +182,15 @@ export default function CustomersPage() {
             </thead>
             <tbody>
               {loading ? (
-                <tr><td colSpan={9} className="px-4 py-8 text-center text-dark-500">Loading...</td></tr>
+                <tr><td colSpan={9} className="px-4 py-8 text-center text-slate-600">Loading...</td></tr>
               ) : filtered.map(c => (
-                <tr key={c.customer_id} className="border-b border-dark-800/50 hover:bg-dark-800/30 transition-colors">
-                  <td className="px-4 py-3 font-mono text-xs text-brand-400">{c.customer_id}</td>
+                <tr key={c.customer_id} className="border-b border-slate-200/50 hover:bg-slate-50 transition-colors">
+                  <td className="px-4 py-3 font-mono text-xs text-brand-700">{c.customer_id}</td>
                   <td className="px-4 py-3">
-                    <div className="font-medium text-white">{c.name}</div>
-                    <div className="text-xs text-dark-500">{c.email}</div>
+                    <div className="font-medium text-slate-900">{c.name}</div>
+                    <div className="text-xs text-slate-600">{c.email}</div>
                   </td>
-                  <td className="px-4 py-3 font-mono text-xs text-dark-300">{c.phone}</td>
+                  <td className="px-4 py-3 font-mono text-xs text-slate-700">{c.phone}</td>
                   <td className="px-4 py-3">
                     <span className={`badge ${c.kyc_status === 'verified' ? 'badge-green' : c.kyc_status === 'pending' ? 'badge-yellow' : 'badge-red'}`}>
                       {c.kyc_status}
@@ -201,21 +201,21 @@ export default function CustomersPage() {
                   </td>
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-2">
-                      <div className="flex-1 bg-dark-800 rounded-full h-1.5 w-16">
+                      <div className="flex-1 bg-slate-200 rounded-full h-1.5 w-16">
                         <div className="bg-emerald-500 h-1.5 rounded-full" style={{ width: `${c.on_time_payment_rate * 100}%` }} />
                       </div>
-                      <span className="text-xs text-dark-400">{Math.round(c.on_time_payment_rate * 100)}%</span>
+                      <span className="text-xs text-slate-600">{Math.round(c.on_time_payment_rate * 100)}%</span>
                     </div>
                   </td>
                   <td className="px-4 py-3 text-center">
-                    <span className="text-white font-medium">{c.previous_bookings}</span>
-                    <span className="text-dark-500 text-xs"> / {c.completed_bookings} done</span>
+                    <span className="text-slate-900 font-medium">{c.previous_bookings}</span>
+                    <span className="text-slate-600 text-xs"> / {c.completed_bookings} done</span>
                   </td>
                   <td className="px-4 py-3 max-w-32">
-                    <p className="text-xs text-dark-400 truncate">{c.notes || '—'}</p>
+                    <p className="text-xs text-slate-600 truncate">{c.notes || '—'}</p>
                   </td>
                   <td className="px-4 py-3">
-                    <button onClick={() => setNotesCustomer(c)} className="btn-ghost p-1.5 text-blue-400" title="Add Notes">
+                    <button onClick={() => setNotesCustomer(c)} className="btn-ghost p-1.5 text-blue-700" title="Add Notes">
                       <MessageSquare className="w-3.5 h-3.5" />
                     </button>
                   </td>

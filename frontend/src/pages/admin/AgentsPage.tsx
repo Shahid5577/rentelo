@@ -32,8 +32,8 @@ function AgentModal({ agent, categories, onClose, onSave }: {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-2xl max-h-[90vh] overflow-y-auto">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between sticky top-0 bg-dark-900">
-          <h3 className="font-semibold text-white">{agent ? 'Edit Agent' : 'Create AI Agent'}</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between sticky top-0 bg-white">
+          <h3 className="font-semibold text-slate-900">{agent ? 'Edit Agent' : 'Create AI Agent'}</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-4">
@@ -56,13 +56,13 @@ function AgentModal({ agent, categories, onClose, onSave }: {
             <div className="grid grid-cols-3 gap-2">
               {VOICE_OPTIONS.map(v => (
                 <button key={v} onClick={() => setForm(p => ({ ...p, voice_type: v }))}
-                  className={`p-2.5 rounded-lg border text-left transition-colors ${form.voice_type === v ? 'bg-brand-600/20 border-brand-500' : 'border-dark-700 hover:border-dark-600'}`}>
+                  className={`p-2.5 rounded-lg border text-left transition-colors ${form.voice_type === v ? 'bg-brand-600/20 border-brand-500' : 'border-slate-200 hover:border-slate-300'}`}>
                   <div className="flex items-center gap-1.5 mb-1">
-                    <Mic className="w-3 h-3 text-brand-400" />
-                    <span className="text-sm font-medium text-white capitalize">{v}</span>
-                    {form.voice_type === v && <Check className="w-3 h-3 text-brand-400 ml-auto" />}
+                    <Mic className="w-3 h-3 text-brand-700" />
+                    <span className="text-sm font-medium text-slate-900 capitalize">{v}</span>
+                    {form.voice_type === v && <Check className="w-3 h-3 text-brand-700 ml-auto" />}
                   </div>
-                  <p className="text-xs text-dark-500">{VOICES_DESC[v]}</p>
+                  <p className="text-xs text-slate-600">{VOICES_DESC[v]}</p>
                 </button>
               ))}
             </div>
@@ -88,9 +88,9 @@ function AgentModal({ agent, categories, onClose, onSave }: {
           <div>
             <label className="label">Avatar Color</label>
             <div className="flex items-center gap-3">
-              <input type="color" value={form.avatar_color || '#6366f1'} onChange={e => setForm(p => ({ ...p, avatar_color: e.target.value }))} className="w-10 h-10 rounded-lg cursor-pointer bg-transparent border border-dark-700" />
+              <input type="color" value={form.avatar_color || '#6366f1'} onChange={e => setForm(p => ({ ...p, avatar_color: e.target.value }))} className="w-10 h-10 rounded-lg cursor-pointer bg-transparent border border-slate-200" />
               <div className="w-10 h-10 rounded-full" style={{ backgroundColor: form.avatar_color || '#6366f1' }} />
-              <span className="text-dark-400 text-sm">{form.avatar_color}</span>
+              <span className="text-slate-600 text-sm">{form.avatar_color}</span>
             </div>
           </div>
 
@@ -111,13 +111,13 @@ function AgentModal({ agent, categories, onClose, onSave }: {
             <div className="grid grid-cols-2 gap-2">
               {categories.map(cat => (
                 <label key={cat.category_id} className={`flex items-center gap-2 p-2.5 rounded-lg border cursor-pointer transition-colors ${
-                  (form.campaign_types || []).includes(cat.category_id) ? 'bg-brand-600/10 border-brand-600/40' : 'border-dark-700 hover:border-dark-600'
+                  (form.campaign_types || []).includes(cat.category_id) ? 'bg-brand-600/10 border-brand-600/40' : 'border-slate-200 hover:border-slate-300'
                 }`}>
                   <input type="checkbox" checked={(form.campaign_types || []).includes(cat.category_id)}
                     onChange={() => toggleCampaign(cat.category_id)} className="w-4 h-4" />
                   <div>
-                    <div className="text-sm text-white">{cat.name}</div>
-                    <div className="text-xs text-dark-500 capitalize">{cat.type}</div>
+                    <div className="text-sm text-slate-900">{cat.name}</div>
+                    <div className="text-xs text-slate-600 capitalize">{cat.type}</div>
                   </div>
                 </label>
               ))}
@@ -169,8 +169,8 @@ export default function AgentsPage() {
     <div className="p-6 space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold text-white">AI Agents</h1>
-          <p className="text-dark-400 text-sm">{agentsList.filter(a => a.active).length} active agents</p>
+          <h1 className="text-2xl font-bold text-slate-900">AI Agents</h1>
+          <p className="text-slate-600 text-sm">{agentsList.filter(a => a.active).length} active agents</p>
         </div>
         <button onClick={() => { setEditAgent(undefined); setShowModal(true); }} className="btn-primary flex items-center gap-2">
           <Plus className="w-4 h-4" /> Create Agent
@@ -181,47 +181,47 @@ export default function AgentsPage() {
         {agentsList.map(agent => (
           <div key={agent.agent_id} className={`card p-4 ${!agent.active ? 'opacity-60' : ''}`}>
             <div className="flex items-start gap-3 mb-4">
-              <div className="w-12 h-12 rounded-full flex items-center justify-center font-bold text-white text-lg flex-shrink-0"
+              <div className="w-12 h-12 rounded-full flex items-center justify-center font-bold text-slate-900 text-lg flex-shrink-0"
                 style={{ backgroundColor: agent.avatar_color + '40', border: `2px solid ${agent.avatar_color}60` }}>
                 <span style={{ color: agent.avatar_color }}>{agent.name.charAt(0)}</span>
               </div>
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2">
-                  <h3 className="font-semibold text-white">{agent.name}</h3>
+                  <h3 className="font-semibold text-slate-900">{agent.name}</h3>
                   <span className={`badge ${agent.active ? 'badge-green' : 'badge-gray'} text-xs`}>
                     {agent.active ? 'Active' : 'Inactive'}
                   </span>
                 </div>
-                <p className="text-xs text-dark-500 mt-0.5 capitalize">{agent.specialization} · {agent.voice_type} voice</p>
+                <p className="text-xs text-slate-600 mt-0.5 capitalize">{agent.specialization} · {agent.voice_type} voice</p>
               </div>
               <div className="flex gap-1">
                 <button onClick={() => { setEditAgent(agent); setShowModal(true); }} className="btn-ghost p-1.5">
                   <Edit2 className="w-3.5 h-3.5" />
                 </button>
                 <button onClick={() => toggleActive(agent)} className="btn-ghost p-1.5">
-                  {agent.active ? <ToggleRight className="w-4 h-4 text-emerald-400" /> : <ToggleLeft className="w-4 h-4 text-dark-500" />}
+                  {agent.active ? <ToggleRight className="w-4 h-4 text-emerald-700" /> : <ToggleLeft className="w-4 h-4 text-slate-600" />}
                 </button>
               </div>
             </div>
 
-            <p className="text-xs text-dark-400 mb-4 line-clamp-2">{agent.personality}</p>
+            <p className="text-xs text-slate-600 mb-4 line-clamp-2">{agent.personality}</p>
 
             <div className="grid grid-cols-2 gap-3 mb-4">
-              <div className="bg-dark-800/50 rounded-lg p-2 text-center">
-                <div className="text-lg font-bold text-white">{agent.calls_handled}</div>
-                <div className="text-xs text-dark-500">Calls Handled</div>
+              <div className="bg-slate-50 rounded-lg p-2 text-center">
+                <div className="text-lg font-bold text-slate-900">{agent.calls_handled}</div>
+                <div className="text-xs text-slate-600">Calls Handled</div>
               </div>
-              <div className="bg-dark-800/50 rounded-lg p-2 text-center">
-                <div className="text-lg font-bold text-emerald-400">{Math.round(agent.success_rate * 100)}%</div>
-                <div className="text-xs text-dark-500">Success Rate</div>
+              <div className="bg-slate-50 rounded-lg p-2 text-center">
+                <div className="text-lg font-bold text-emerald-700">{Math.round(agent.success_rate * 100)}%</div>
+                <div className="text-xs text-slate-600">Success Rate</div>
               </div>
             </div>
 
             <div>
-              <p className="text-xs text-dark-500 mb-1.5">Assigned Categories</p>
+              <p className="text-xs text-slate-600 mb-1.5">Assigned Categories</p>
               <div className="flex flex-wrap gap-1">
                 {agent.campaign_types.length === 0 ? (
-                  <span className="text-xs text-dark-600">None assigned</span>
+                  <span className="text-xs text-slate-500">None assigned</span>
                 ) : agent.campaign_types.map(catId => {
                   const cat = categories.find(c => c.category_id === catId);
                   return cat ? (

@@ -19,8 +19,8 @@ function RemarksModal({ booking, onClose, onSave }: {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-lg">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between">
-          <h3 className="font-semibold text-white">Update Remarks — {booking.booking_id}</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between">
+          <h3 className="font-semibold text-slate-900">Update Remarks — {booking.booking_id}</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-4">
@@ -34,9 +34,9 @@ function RemarksModal({ booking, onClose, onSave }: {
               <label className="label">History</label>
               <div className="space-y-2 max-h-40 overflow-y-auto">
                 {[...booking.remarks_history].reverse().map((r, i) => (
-                  <div key={i} className="bg-dark-800/50 rounded-lg p-2.5">
-                    <p className="text-sm text-dark-200">{r.text}</p>
-                    <p className="text-xs text-dark-500 mt-1">{r.author} · {new Date(r.timestamp).toLocaleString('en-IN')}</p>
+                  <div key={i} className="bg-slate-50 rounded-lg p-2.5">
+                    <p className="text-sm text-slate-800">{r.text}</p>
+                    <p className="text-xs text-slate-600 mt-1">{r.author} · {new Date(r.timestamp).toLocaleString('en-IN')}</p>
                   </div>
                 ))}
               </div>
@@ -63,16 +63,16 @@ function InitiateCallModal({ booking, agents, categories, onClose, onCall }: {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-md">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between">
-          <h3 className="font-semibold text-white">Initiate AI Call</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between">
+          <h3 className="font-semibold text-slate-900">Initiate AI Call</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-4">
           <div>
             <label className="label">Booking</label>
-            <div className="bg-dark-800/50 rounded-lg p-3 text-sm">
-              <p className="font-medium text-white">{booking.booking_id}</p>
-              <p className="text-dark-400">{booking.vehicle_model} · Due: {new Date(booking.due_date).toLocaleDateString('en-IN')}</p>
+            <div className="bg-slate-50 rounded-lg p-3 text-sm">
+              <p className="font-medium text-slate-900">{booking.booking_id}</p>
+              <p className="text-slate-600">{booking.vehicle_model} · Due: {new Date(booking.due_date).toLocaleDateString('en-IN')}</p>
             </div>
           </div>
           <div>
@@ -93,7 +93,7 @@ function InitiateCallModal({ booking, agents, categories, onClose, onCall }: {
             <div className="flex gap-2">
               {['outbound', 'inbound'].map(t => (
                 <button key={t} onClick={() => setCallType(t)}
-                  className={`flex-1 py-2 rounded-lg border text-sm capitalize transition-colors ${callType === t ? 'bg-brand-600/20 border-brand-500 text-brand-300' : 'border-dark-700 text-dark-400 hover:text-dark-200'}`}>
+                  className={`flex-1 py-2 rounded-lg border text-sm capitalize transition-colors ${callType === t ? 'bg-brand-50 border border-brand-200 text-slate-900 font-semibold' : 'border-slate-200 tab-btn'}`}>
                   {t}
                 </button>
               ))}
@@ -179,8 +179,8 @@ export default function BookingsPage() {
     <div className="p-6 space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold text-white">Bookings</h1>
-          <p className="text-dark-400 text-sm">{filtered.length} of {bookings.length} bookings</p>
+          <h1 className="text-2xl font-bold text-slate-900">Bookings</h1>
+          <p className="text-slate-600 text-sm">{filtered.length} of {bookings.length} bookings</p>
         </div>
         <div className="flex gap-2">
           <input ref={fileRef} type="file" accept=".json" className="hidden" onChange={handleImport} />
@@ -196,14 +196,14 @@ export default function BookingsPage() {
       {/* Filters */}
       <div className="flex flex-wrap gap-3">
         <div className="relative flex-1 min-w-48">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-dark-500" />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-600" />
           <input value={search} onChange={e => setSearch(e.target.value)}
             className="input pl-9" placeholder="Search booking ID, vehicle, customer..." />
         </div>
-        <div className="flex gap-1 bg-dark-900 border border-dark-800 rounded-lg p-1">
+        <div className="flex gap-1 tab-bar">
           {statuses.map(s => (
             <button key={s} onClick={() => setStatusFilter(s)}
-              className={`px-3 py-1 rounded text-xs capitalize transition-colors ${statusFilter === s ? 'bg-brand-600/30 text-brand-300' : 'text-dark-400 hover:text-dark-200'}`}>
+              className={`tab-btn ${statusFilter === s ? 'tab-btn-active' : 'tab-btn'}`}>
               {s}
             </button>
           ))}
@@ -214,7 +214,7 @@ export default function BookingsPage() {
       <div className="card overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
-            <thead className="border-b border-dark-800">
+            <thead className="border-b border-slate-200">
               <tr>
                 {['Booking ID', 'Vehicle', 'Status', 'Due Date', 'Amount Due', 'Risk', 'Remarks', 'Actions'].map(h => (
                   <th key={h} className="text-left table-header px-4 py-3">{h}</th>
@@ -223,42 +223,42 @@ export default function BookingsPage() {
             </thead>
             <tbody>
               {loading ? (
-                <tr><td colSpan={8} className="px-4 py-8 text-center text-dark-500">Loading...</td></tr>
+                <tr><td colSpan={8} className="px-4 py-8 text-center text-slate-600">Loading...</td></tr>
               ) : filtered.length === 0 ? (
-                <tr><td colSpan={8} className="px-4 py-8 text-center text-dark-500">No bookings found</td></tr>
+                <tr><td colSpan={8} className="px-4 py-8 text-center text-slate-600">No bookings found</td></tr>
               ) : filtered.map(b => (
-                <tr key={b.booking_id} className="border-b border-dark-800/50 hover:bg-dark-800/30 transition-colors">
+                <tr key={b.booking_id} className="border-b border-slate-200/50 hover:bg-slate-50 transition-colors">
                   <td className="px-4 py-3">
-                    <div className="font-mono text-xs text-brand-400">{b.booking_id}</div>
-                    <div className="text-xs text-dark-500">{b.customer_id}</div>
+                    <div className="font-mono text-xs text-brand-700">{b.booking_id}</div>
+                    <div className="text-xs text-slate-600">{b.customer_id}</div>
                   </td>
                   <td className="px-4 py-3">
-                    <div className="font-medium text-white">{b.vehicle_model}</div>
-                    <div className="text-xs text-dark-500 font-mono">{b.vehicle_number}</div>
+                    <div className="font-medium text-slate-900">{b.vehicle_model}</div>
+                    <div className="text-xs text-slate-600 font-mono">{b.vehicle_number}</div>
                   </td>
                   <td className="px-4 py-3">
                     <span className={`badge ${STATUS_COLORS[b.status] || 'badge-gray'}`}>{b.status}</span>
                   </td>
-                  <td className="px-4 py-3 text-dark-300 text-xs">
+                  <td className="px-4 py-3 text-slate-700 text-xs">
                     {new Date(b.due_date).toLocaleDateString('en-IN')}
                     <br />{new Date(b.due_date).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })}
                   </td>
                   <td className="px-4 py-3">
-                    <div className="font-bold text-white">₹{b.total_due.toLocaleString()}</div>
-                    {b.penalty_due > 0 && <div className="text-xs text-red-400">+₹{b.penalty_due} penalty</div>}
+                    <div className="font-bold text-slate-900">₹{b.total_due.toLocaleString()}</div>
+                    {b.penalty_due > 0 && <div className="text-xs text-red-700">+₹{b.penalty_due} penalty</div>}
                   </td>
                   <td className="px-4 py-3">
                     <span className={`badge ${RISK_COLORS[b.risk_score] || 'badge-gray'}`}>{b.risk_score}</span>
                   </td>
                   <td className="px-4 py-3 max-w-32">
-                    <p className="text-xs text-dark-400 truncate">{b.remarks || '—'}</p>
+                    <p className="text-xs text-slate-600 truncate">{b.remarks || '—'}</p>
                   </td>
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-1">
-                      <button onClick={() => setCallBooking(b)} className="btn-ghost p-1.5 text-brand-400" title="Initiate Call">
+                      <button onClick={() => setCallBooking(b)} className="btn-ghost p-1.5 text-brand-700" title="Initiate Call">
                         <Phone className="w-3.5 h-3.5" />
                       </button>
-                      <button onClick={() => setRemarksBooking(b)} className="btn-ghost p-1.5 text-blue-400" title="Remarks">
+                      <button onClick={() => setRemarksBooking(b)} className="btn-ghost p-1.5 text-blue-700" title="Remarks">
                         <MessageSquare className="w-3.5 h-3.5" />
                       </button>
                     </div>

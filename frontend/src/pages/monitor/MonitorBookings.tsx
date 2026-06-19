@@ -11,8 +11,8 @@ function RemarksModal({ booking, onClose, onSave }: {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-lg">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between">
-          <h3 className="font-semibold text-white">Update Remarks — {booking.booking_id}</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between">
+          <h3 className="font-semibold text-slate-900">Update Remarks — {booking.booking_id}</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-4">
@@ -26,9 +26,9 @@ function RemarksModal({ booking, onClose, onSave }: {
               <label className="label">Previous Remarks</label>
               <div className="space-y-2 max-h-36 overflow-y-auto">
                 {[...booking.remarks_history].reverse().map((r, i) => (
-                  <div key={i} className="bg-dark-800/50 rounded-lg p-2.5">
-                    <p className="text-sm text-dark-200">{r.text}</p>
-                    <p className="text-xs text-dark-500 mt-1">{r.author} · {new Date(r.timestamp).toLocaleString('en-IN')}</p>
+                  <div key={i} className="bg-slate-50 rounded-lg p-2.5">
+                    <p className="text-sm text-slate-800">{r.text}</p>
+                    <p className="text-xs text-slate-600 mt-1">{r.author} · {new Date(r.timestamp).toLocaleString('en-IN')}</p>
                   </div>
                 ))}
               </div>
@@ -90,21 +90,21 @@ export default function MonitorBookings() {
     <div className="p-6 space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold text-white">Bookings Monitor</h1>
-          <p className="text-dark-400 text-sm">{filtered.length} bookings</p>
+          <h1 className="text-2xl font-bold text-slate-900">Bookings Monitor</h1>
+          <p className="text-slate-600 text-sm">{filtered.length} bookings</p>
         </div>
       </div>
 
       <div className="flex flex-wrap gap-3">
         <div className="relative flex-1 min-w-48">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-dark-500" />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-600" />
           <input value={search} onChange={e => setSearch(e.target.value)}
             className="input pl-9" placeholder="Search..." />
         </div>
-        <div className="flex gap-1 bg-dark-900 border border-dark-800 rounded-lg p-1">
+        <div className="flex gap-1 tab-bar">
           {['all', 'active', 'overdue', 'returned'].map(s => (
             <button key={s} onClick={() => setStatusFilter(s)}
-              className={`px-3 py-1 rounded text-xs capitalize transition-colors ${statusFilter === s ? 'bg-brand-600/30 text-brand-300' : 'text-dark-400 hover:text-dark-200'}`}>
+              className={`tab-btn ${statusFilter === s ? 'tab-btn-active' : 'tab-btn'}`}>
               {s}
             </button>
           ))}
@@ -112,37 +112,37 @@ export default function MonitorBookings() {
       </div>
 
       <div className="space-y-2">
-        {loading ? <p className="text-dark-500 text-sm">Loading...</p> :
+        {loading ? <p className="text-slate-600 text-sm">Loading...</p> :
          filtered.map(b => (
           <div key={b.booking_id} className="card p-4 flex items-center gap-4">
             <div className="flex-1 min-w-0">
               <div className="flex items-center gap-2 mb-1">
-                <span className="font-mono text-sm text-brand-400">{b.booking_id}</span>
+                <span className="font-mono text-sm text-brand-700">{b.booking_id}</span>
                 <span className={`badge ${STATUS_COLORS[b.status] || 'badge-gray'}`}>{b.status}</span>
                 <span className={`badge ${b.risk_score === 'high' ? 'badge-red' : b.risk_score === 'medium' ? 'badge-yellow' : 'badge-green'}`}>{b.risk_score} risk</span>
               </div>
-              <div className="flex items-center gap-3 text-sm text-dark-300">
+              <div className="flex items-center gap-3 text-sm text-slate-700">
                 <span>{b.vehicle_model}</span>
-                <span className="text-dark-600">·</span>
+                <span className="text-slate-500">·</span>
                 <span className="font-mono text-xs">{b.vehicle_number}</span>
-                <span className="text-dark-600">·</span>
+                <span className="text-slate-500">·</span>
                 <span>Due: {new Date(b.due_date).toLocaleDateString('en-IN')}</span>
               </div>
               {b.remarks && (
-                <p className="text-xs text-dark-500 mt-1 italic">"{b.remarks}"</p>
+                <p className="text-xs text-slate-600 mt-1 italic">"{b.remarks}"</p>
               )}
             </div>
 
             <div className="text-right flex-shrink-0">
-              <p className="font-bold text-white">₹{b.total_due.toLocaleString()}</p>
-              {b.penalty_due > 0 && <p className="text-xs text-red-400">+₹{b.penalty_due} penalty</p>}
+              <p className="font-bold text-slate-900">₹{b.total_due.toLocaleString()}</p>
+              {b.penalty_due > 0 && <p className="text-xs text-red-700">+₹{b.penalty_due} penalty</p>}
             </div>
 
             <div className="flex gap-1 flex-shrink-0">
-              <button onClick={() => setRemarksBooking(b)} className="btn-ghost p-1.5 text-blue-400" title="Add Remarks">
+              <button onClick={() => setRemarksBooking(b)} className="btn-ghost p-1.5 text-blue-700" title="Add Remarks">
                 <MessageSquare className="w-4 h-4" />
               </button>
-              <button onClick={() => navigate('/call-console')} className="btn-ghost p-1.5 text-brand-400" title="Call Console">
+              <button onClick={() => navigate('/call-console')} className="btn-ghost p-1.5 text-brand-700" title="Call Console">
                 <Phone className="w-4 h-4" />
               </button>
             </div>

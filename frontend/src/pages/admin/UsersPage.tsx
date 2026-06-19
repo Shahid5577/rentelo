@@ -28,8 +28,8 @@ function UserModal({ user, agents, onClose, onSave }: {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-lg max-h-[90vh] overflow-y-auto">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between sticky top-0 bg-dark-900">
-          <h3 className="font-semibold text-white">{user ? 'Edit User' : 'Add User'}</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between sticky top-0 bg-white">
+          <h3 className="font-semibold text-slate-900">{user ? 'Edit User' : 'Add User'}</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-4">
@@ -58,7 +58,7 @@ function UserModal({ user, agents, onClose, onSave }: {
             <div className="flex gap-2">
               {['admin', 'monitoring'].map(r => (
                 <button key={r} onClick={() => setForm(p => ({ ...p, role: r as 'admin' | 'monitoring' }))}
-                  className={`flex-1 py-2 rounded-lg border text-sm capitalize transition-colors ${form.role === r ? 'bg-brand-600/20 border-brand-500 text-brand-300' : 'border-dark-700 text-dark-400'}`}>
+                  className={`flex-1 py-2 rounded-lg border text-sm capitalize transition-colors ${form.role === r ? 'bg-brand-50 border border-brand-200 text-slate-900 font-semibold' : 'border-slate-200 text-slate-600'}`}>
                   {r}
                 </button>
               ))}
@@ -72,7 +72,7 @@ function UserModal({ user, agents, onClose, onSave }: {
                 <div className="grid grid-cols-2 gap-2">
                   {allPerms.map(p => (
                     <label key={p} className={`flex items-center gap-2 p-2 rounded-lg border cursor-pointer text-sm transition-colors ${
-                      (form.permissions || []).includes(p) ? 'bg-brand-600/10 border-brand-600/40 text-brand-300' : 'border-dark-700 text-dark-400'
+                      (form.permissions || []).includes(p) ? 'bg-brand-600/10 border-brand-600/40 text-slate-900' : 'border-slate-200 text-slate-600'
                     }`}>
                       <input type="checkbox" checked={(form.permissions || []).includes(p)}
                         onChange={() => togglePerm(p)} className="w-3.5 h-3.5" />
@@ -87,15 +87,15 @@ function UserModal({ user, agents, onClose, onSave }: {
                 <div className="space-y-2">
                   {agents.map(a => (
                     <label key={a.agent_id} className={`flex items-center gap-2 p-2 rounded-lg border cursor-pointer transition-colors ${
-                      (form.agent_access || []).includes(a.agent_id) ? 'bg-emerald-900/20 border-emerald-800/40' : 'border-dark-700'
+                      (form.agent_access || []).includes(a.agent_id) ? 'bg-emerald-900/20 border-emerald-800/40' : 'border-slate-200'
                     }`}>
                       <input type="checkbox" checked={(form.agent_access || []).includes(a.agent_id)}
                         onChange={() => toggleAgent(a.agent_id)} className="w-4 h-4" />
                       <div className="w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold" style={{ backgroundColor: a.avatar_color + '40', color: a.avatar_color }}>
                         {a.name.charAt(0)}
                       </div>
-                      <span className="text-sm text-white">{a.name}</span>
-                      <span className="text-xs text-dark-500 capitalize ml-auto">{a.specialization}</span>
+                      <span className="text-sm text-slate-900">{a.name}</span>
+                      <span className="text-xs text-slate-600 capitalize ml-auto">{a.specialization}</span>
                     </label>
                   ))}
                 </div>
@@ -147,8 +147,8 @@ export default function UsersPage() {
     <div className="p-6 space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold text-white">Users & Access</h1>
-          <p className="text-dark-400 text-sm">Manage admin and monitoring users</p>
+          <h1 className="text-2xl font-bold text-slate-900">Users & Access</h1>
+          <p className="text-slate-600 text-sm">Manage admin and monitoring users</p>
         </div>
         <button onClick={() => { setEditUser(undefined); setShowModal(true); }} className="btn-primary flex items-center gap-2">
           <Plus className="w-4 h-4" /> Add User
@@ -159,23 +159,23 @@ export default function UsersPage() {
         {usersList.map(u => (
           <div key={u.user_id} className="card p-4">
             <div className="flex items-start gap-3">
-              <div className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-white ${u.role === 'admin' ? 'bg-brand-600/30 border border-brand-600/50' : 'bg-blue-600/20 border border-blue-600/30'}`}>
+              <div className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-slate-900 ${u.role === 'admin' ? 'bg-brand-600/30 border border-brand-600/50' : 'bg-blue-600/20 border border-blue-600/30'}`}>
                 {u.name.charAt(0)}
               </div>
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2">
-                  <h3 className="font-semibold text-white">{u.name}</h3>
+                  <h3 className="font-semibold text-slate-900">{u.name}</h3>
                   <span className={`badge ${u.role === 'admin' ? 'badge-red' : 'badge-blue'} capitalize`}>
                     {u.role === 'admin' ? <Shield className="w-3 h-3 mr-1 inline" /> : <Eye className="w-3 h-3 mr-1 inline" />}
                     {u.role}
                   </span>
                   <span className={`badge ${u.active ? 'badge-green' : 'badge-gray'}`}>{u.active ? 'Active' : 'Inactive'}</span>
                 </div>
-                <p className="text-xs text-dark-500 mt-0.5">@{u.username} · {u.email}</p>
+                <p className="text-xs text-slate-600 mt-0.5">@{u.username} · {u.email}</p>
 
                 {u.role === 'monitoring' && (
                   <div className="mt-2">
-                    <p className="text-xs text-dark-600 mb-1">Permissions:</p>
+                    <p className="text-xs text-slate-500 mb-1">Permissions:</p>
                     <div className="flex flex-wrap gap-1">
                       {(u.permissions || []).map(p => (
                         <span key={p} className="badge badge-gray text-xs">{p.replace(/_/g, ' ')}</span>
@@ -186,7 +186,7 @@ export default function UsersPage() {
 
                 {u.agent_access && u.agent_access.length > 0 && (
                   <div className="mt-2">
-                    <p className="text-xs text-dark-600 mb-1">Agent Access:</p>
+                    <p className="text-xs text-slate-500 mb-1">Agent Access:</p>
                     <div className="flex flex-wrap gap-1">
                       {u.agent_access.map(agentId => {
                         const agent = agents.find(a => a.agent_id === agentId);
@@ -203,7 +203,7 @@ export default function UsersPage() {
                 <button onClick={() => { setEditUser(u); setShowModal(true); }} className="btn-ghost p-1.5">
                   <Edit2 className="w-3.5 h-3.5" />
                 </button>
-                <button onClick={() => handleDelete(u.user_id)} className="btn-ghost p-1.5 text-red-400">
+                <button onClick={() => handleDelete(u.user_id)} className="btn-ghost p-1.5 text-red-700">
                   <Trash2 className="w-3.5 h-3.5" />
                 </button>
               </div>

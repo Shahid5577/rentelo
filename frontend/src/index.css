@@ -69,6 +69,28 @@
     @apply text-xs font-bold text-slate-500 uppercase tracking-wider;
   }
 
+  .tab-bar {
+    @apply flex gap-1 bg-slate-100 border border-slate-200 rounded-xl p-1;
+  }
+  .tab-btn-active {
+    @apply px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-brand-200 text-slate-900 shadow-sm;
+  }
+  .tab-btn {
+    @apply px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-white/70 transition-colors capitalize;
+  }
+  .page-title {
+    @apply text-2xl font-bold text-slate-900;
+  }
+  .page-subtitle {
+    @apply text-slate-600 text-sm;
+  }
+  .modal-header {
+    @apply p-4 border-b border-slate-200 flex items-center justify-between sticky top-0 bg-white z-10;
+  }
+  .modal-title {
+    @apply font-semibold text-slate-900;
+  }
+
   .pulse-dot {
     @apply w-2 h-2 rounded-full animate-pulse;
   }

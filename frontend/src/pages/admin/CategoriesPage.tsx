@@ -22,8 +22,8 @@ function CategoryModal({ cat, onClose, onSave }: {
   return (
     <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
       <div className="card w-full max-w-2xl max-h-[90vh] overflow-y-auto">
-        <div className="p-4 border-b border-dark-800 flex items-center justify-between sticky top-0 bg-dark-900">
-          <h3 className="font-semibold text-white">{cat ? 'Edit Category' : 'Create Category'}</h3>
+        <div className="p-4 border-b border-slate-200 flex items-center justify-between sticky top-0 bg-white">
+          <h3 className="font-semibold text-slate-900">{cat ? 'Edit Category' : 'Create Category'}</h3>
           <button onClick={onClose} className="btn-ghost p-1"><X className="w-4 h-4" /></button>
         </div>
         <div className="p-4 space-y-4">
@@ -50,7 +50,7 @@ function CategoryModal({ cat, onClose, onSave }: {
               <div className="flex gap-2">
                 {['outbound', 'inbound'].map(t => (
                   <button key={t} onClick={() => setForm(p => ({ ...p, type: t as 'inbound' | 'outbound' }))}
-                    className={`flex-1 py-2 rounded-lg border text-sm capitalize transition-colors ${form.type === t ? 'bg-brand-600/20 border-brand-500 text-brand-300' : 'border-dark-700 text-dark-400'}`}>
+                    className={`flex-1 py-2 rounded-lg border text-sm capitalize transition-colors ${form.type === t ? 'bg-brand-50 border border-brand-200 text-slate-900 font-semibold' : 'border-slate-200 text-slate-600'}`}>
                     {t}
                   </button>
                 ))}
@@ -74,7 +74,7 @@ function CategoryModal({ cat, onClose, onSave }: {
 
           <div>
             <label className="label">Call Script</label>
-            <p className="text-xs text-dark-500 mb-2">
+            <p className="text-xs text-slate-600 mb-2">
               Use variables: {'{{customer_name}} {{vehicle_model}} {{due_date}} {{total_due}} {{pickup_hub}} {{pickup_date}} {{pickup_time}} {{due_time}} {{payment_due}}'}
             </p>
             <textarea value={form.script || ''} onChange={e => setForm(p => ({ ...p, script: e.target.value }))}
@@ -140,8 +140,8 @@ export default function CategoriesPage() {
     <div className="p-6 space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold text-white">Categories & Scripts</h1>
-          <p className="text-dark-400 text-sm">Manage call categories, scripts and automation rules</p>
+          <h1 className="text-2xl font-bold text-slate-900">Categories & Scripts</h1>
+          <p className="text-slate-600 text-sm">Manage call categories, scripts and automation rules</p>
         </div>
         <button onClick={() => { setEditCat(undefined); setShowModal(true); }} className="btn-primary flex items-center gap-2">
           <Plus className="w-4 h-4" /> Add Category
@@ -153,18 +153,18 @@ export default function CategoriesPage() {
           <div key={cat.category_id} className={`card p-4 ${!cat.active ? 'opacity-60' : ''}`}>
             <div className="flex items-start gap-4">
               <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${cat.type === 'outbound' ? 'bg-brand-900/30 border border-brand-800/40' : 'bg-blue-900/30 border border-blue-800/40'}`}>
-                {cat.type === 'outbound' ? <PhoneOutgoing className="w-5 h-5 text-brand-400" /> : <PhoneIncoming className="w-5 h-5 text-blue-400" />}
+                {cat.type === 'outbound' ? <PhoneOutgoing className="w-5 h-5 text-brand-700" /> : <PhoneIncoming className="w-5 h-5 text-blue-700" />}
               </div>
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2 mb-1">
-                  <h3 className="font-semibold text-white">{cat.name}</h3>
+                  <h3 className="font-semibold text-slate-900">{cat.name}</h3>
                   <span className={`badge ${cat.type === 'outbound' ? 'badge-purple' : 'badge-blue'}`}>{cat.type}</span>
                   <span className={`badge ${cat.active ? 'badge-green' : 'badge-gray'}`}>{cat.active ? 'Active' : 'Inactive'}</span>
                   <span className="badge badge-yellow">Priority {cat.priority}</span>
                 </div>
-                <p className="text-sm text-dark-400 mb-2">{cat.description}</p>
+                <p className="text-sm text-slate-600 mb-2">{cat.description}</p>
                 
-                <div className="flex items-center gap-4 text-xs text-dark-500">
+                <div className="flex items-center gap-4 text-xs text-slate-600">
                   {cat.trigger && (
                     <div className="flex items-center gap-1">
                       <Clock className="w-3 h-3" />
@@ -174,20 +174,20 @@ export default function CategoriesPage() {
                   <div>{Object.keys(cat.ivr_options || {}).length} IVR options</div>
                 </div>
 
-                <div className="mt-3 bg-dark-800/50 rounded-lg p-3">
-                  <p className="text-xs text-dark-500 mb-1">Script Preview</p>
-                  <p className="text-xs text-dark-300 line-clamp-2">{cat.script}</p>
+                <div className="mt-3 bg-slate-50 rounded-lg p-3">
+                  <p className="text-xs text-slate-600 mb-1">Script Preview</p>
+                  <p className="text-xs text-slate-700 line-clamp-2">{cat.script}</p>
                 </div>
               </div>
 
               <div className="flex items-center gap-1 flex-shrink-0">
                 <button onClick={() => toggleActive(cat)} className="btn-ghost p-1.5">
-                  {cat.active ? <ToggleRight className="w-5 h-5 text-emerald-400" /> : <ToggleLeft className="w-5 h-5 text-dark-500" />}
+                  {cat.active ? <ToggleRight className="w-5 h-5 text-emerald-700" /> : <ToggleLeft className="w-5 h-5 text-slate-600" />}
                 </button>
                 <button onClick={() => { setEditCat(cat); setShowModal(true); }} className="btn-ghost p-1.5">
                   <Edit2 className="w-4 h-4" />
                 </button>
-                <button onClick={() => handleDelete(cat.category_id)} className="btn-ghost p-1.5 text-red-400 hover:text-red-300">
+                <button onClick={() => handleDelete(cat.category_id)} className="btn-ghost p-1.5 text-red-700 hover:text-red-700">
                   <Trash2 className="w-4 h-4" />
                 </button>
               </div>
